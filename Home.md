@@ -2,19 +2,19 @@
 
 ### Purpose
 
-This wiki contains rarely covered topics related to RimWorld, its community and its modding scene. 
+This wiki contains rarely covered topics related to the RimWorld community and its modding scene. 
 
-There are plenty of resources out there that cover the basics of modding or many of the gameplay elements of RimWorld. Any content related to the community of the game, particularly the interaction of players and mod developers is rather sparse if you can find any at all.
+The [large wiki](https://rimworldwiki.com/) contains information about RimWorld as a game and basic modding guidance. Any content related to the community of the game, particularly the interaction of players and mod developers is rather sparse if you can find any at all. The main purpose of this wiki is to covered these topics as well as specific modding topics.
 
 ***
 
 ### Content
 **Player Section**
-1. How to get a bug fixed
-2. Common suggestions to avoid
-3. Intentions of mod developers
+1. Bugs
+2. Suggestions
+3. Mod developer intentions
 4. 
 **Mod Developer Section**
-1. Simple naming conventions
+1. Naming conventions
 2. Code performance
 3. 
