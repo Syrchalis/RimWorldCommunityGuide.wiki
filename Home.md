@@ -10,7 +10,7 @@ The [large wiki](https://rimworldwiki.com/) contains information about RimWorld 
 
 ### Content
 **Player Section**
-1. Bugs
+1. [Bugs](https://github.com/Syrchalis/RimWorldCommunityGuide/wiki/Bugs)
 2. Suggestions
 3. Mod developer intentions
 4. 
