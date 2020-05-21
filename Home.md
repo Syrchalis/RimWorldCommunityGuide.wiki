@@ -16,5 +16,5 @@ The [large wiki](https://rimworldwiki.com/) contains information about RimWorld 
 4. 
 **Mod Developer Section**
 1. Naming conventions
-2. Code performance
+2. [Code Performance](https://github.com/Syrchalis/RimWorldCommunityGuide/wiki/Code-performance)
 3. 
