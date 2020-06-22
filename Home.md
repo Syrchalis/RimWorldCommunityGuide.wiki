@@ -18,3 +18,5 @@ The [large wiki](https://rimworldwiki.com/) contains information about RimWorld 
 1. Naming conventions
 2. [Code Performance](https://github.com/Syrchalis/RimWorldCommunityGuide/wiki/Code-performance)
 3. 
+**Game Mechanics**
+1. [Threat points](https://github.com/Syrchalis/RimWorldCommunityGuide/wiki/Threat-points)
